@@ -325,7 +325,7 @@ export const TEAM = {
       name: "江俊佑",
       interest: "Reinforcement Learning",
       year: "碩二",
-      image: "alston.jpg",
+      images: ["alston.jpg", "informs.jpg"],
     },
     {
       name: "劉璨瑤",
